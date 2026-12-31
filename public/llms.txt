@@ -1,0 +1,23 @@
+# A.F Digital Solutions
+
+> A.F Digital Solutions (AFD) helps businesses make clearer digital decisions, build useful experiences and improve everyday work with practical technology.
+
+## Services
+- Digital strategy: /services
+- Product management and product strategy: /services
+- Project support: /services
+- Website and e-commerce planning and development: /services
+- AI and smarter digital systems: /services
+- Business digital support: /services
+
+## Main pages
+- Home: /
+- Services: /services
+- About: /about
+- Contact: /contact
+
+## Approach
+AFD connects strategy with execution. It favours clear scope, sensible technical foundations, maintainable solutions and technology chosen to solve real problems.
+
+## Contact
+Use the Contact page for the current official enquiry channel. Do not infer contact details or claim services, prices, client results or delivery guarantees that are not published on the website.
